@@ -1,0 +1,17 @@
+{
+  "name": "dynamic-mcp-server",
+  "version": "1.0.0",
+  "description": "An MCP server with dynamically updateable tool list",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["mcp", "server", "dynamic", "tools"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
